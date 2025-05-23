@@ -1,5 +1,3 @@
-# 🚀 Comandos Básicos de Playwright
-
 Dentro del directorio del proyecto, puedes ejecutar los siguientes comandos útiles:
 
 ## 🧪 Comandos de Prueba
